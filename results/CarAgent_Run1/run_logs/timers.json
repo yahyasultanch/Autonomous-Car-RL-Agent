@@ -1,0 +1,47 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1745882786",
+        "python_version": "3.10.12 (main, Jul  5 2023, 18:54:27) [GCC 11.2.0]",
+        "command_line_arguments": "/home/yahyasultan/miniconda3/envs/mlagents/bin/mlagents-learn config.yaml --run-id=CarAgent_Run1",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1745882810"
+    },
+    "total": 23.193822700995952,
+    "count": 1,
+    "self": 0.05396902399661485,
+    "children": {
+        "run_training.setup": {
+            "total": 0.028242405998753384,
+            "count": 1,
+            "self": 0.028242405998753384
+        },
+        "TrainerController.start_learning": {
+            "total": 23.111611271000584,
+            "count": 1,
+            "self": 0.0046296039945445955,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 23.106965761005995,
+                    "count": 1,
+                    "self": 23.106965761005995
+                },
+                "trainer_threads": {
+                    "total": 2.4140026653185487e-06,
+                    "count": 1,
+                    "self": 2.4140026653185487e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 1.3491997378878295e-05,
+                    "count": 1,
+                    "self": 1.3491997378878295e-05
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "CarAgent": {
+        "checkpoints": [
+            {
+                "steps": 9000,
+                "file_path": "results/CarAgent_Run7/CarAgent/CarAgent-9000.onnx",
+                "reward": -89.80000305175781,
+                "creation_time": 1745945579.7311356,
+                "auxillary_file_paths": [
+                    "results/CarAgent_Run7/CarAgent/CarAgent-9000.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 9000,
+            "file_path": "results/CarAgent_Run7/CarAgent.onnx",
+            "reward": -89.80000305175781,
+            "creation_time": 1745945579.7311356,
+            "auxillary_file_paths": [
+                "results/CarAgent_Run7/CarAgent/CarAgent-9000.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
