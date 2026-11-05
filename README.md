@@ -16,6 +16,31 @@ These screenshots document the original project visuals before the GT-style envi
 
 ![Original chase camera](docs/images/baseline-chase.png)
 
+### GT race-day upgrade
+
+The circuit has been rebuilt visually as a more convincing GT/F1-style venue while preserving the original track colliders, checkpoints, vehicle physics, and trained policy.
+
+- Race-day sky, warmer sun, softer shadows, atmospheric fog, and cinematic color grading
+- Darker asphalt and textured grass materials
+- Pit and garage complex with glass, illuminated bays, and roof panels
+- Start/finish gantry and painted starting-grid boxes
+- Floodlight towers, circuit boards, tire and concrete barrier treatments
+- Perimeter landscaping and a wider chase-camera composition
+
+#### Upgraded circuit overview
+
+![Upgraded GT circuit overview](docs/images/enhanced-overview.png)
+
+#### Upgraded chase camera
+
+![Upgraded GT chase camera](docs/images/enhanced-chase.png)
+
+### Before and after
+
+| Original | GT race-day upgrade |
+| --- | --- |
+| ![Original track](docs/images/baseline-chase.png) | ![Upgraded track](docs/images/enhanced-chase.png) |
+
 ## Requirements
 
 - Unity `6000.0.38f1`
